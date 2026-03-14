@@ -1,0 +1,11 @@
+{
+    "name": "focal/test",
+    "description": "Made to claim a vendor",
+    "authors": [
+        {
+            "name": "Patryk",
+            "email": "contact@patryknamyslak.pl"
+        }
+    ],
+    "require": {}
+}
